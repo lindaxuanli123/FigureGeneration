@@ -1,0 +1,30 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_fragment_qc.csv
+
+plot:
+  type: box
+  x: protocol
+  y: insert_size_bp
+  order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  show_points: true
+  show_mean: true
+  comparisons:
+    - ["Standard Kit", "Combined-Opt"]
+    - ["Enz-Frag v1", "Combined-Opt"]
+  stat_test: welch
+  stat_label_style: stars
+  title: "Library Insert Size Consistency Across Protocols"
+  subtitle: "Box = IQR, diamond = mean, dots = individual libraries (n = 12)"
+  xlabel: ""
+  ylabel: "Median Insert Size (bp)"
+  reference_lines:
+    - axis: y
+      value: 300
+      label: "Target Insert (300 bp)"
+      color: "#009E73"
+      label_pos: left
+
+output:
+  path: ../output/03_fragment_size_boxplot
+  formats: [png, svg]

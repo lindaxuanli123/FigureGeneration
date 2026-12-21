@@ -1,0 +1,31 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_bioanalyzer_traces.csv
+
+plot:
+  type: fragment_trace
+  x: fragment_size_bp
+  y: signal_fu
+  hue: protocol
+  hue_order: ["Standard Kit", "Ligation-Opt", "Combined-Opt"]
+  fill: true
+  dimer_region:
+    xmin: 115
+    xmax: 160
+    label: "Adapter Dimer"
+  target_region:
+    xmin: 260
+    xmax: 410
+    label: "Target Library Window"
+  annotate_peaks: true
+  xlim: [80, 680]
+  title: "Bioanalyzer Fragment Size Traces Across Protocols"
+  subtitle: "Combined-Opt eliminates the ~136 bp adapter dimer peak and sharpens library distribution at 330 bp"
+  xlabel: "Fragment Size (bp)"
+  ylabel: "Fluorescence Intensity (FU)"
+  legend_title: "Prep Protocol"
+  legend_loc: upper right
+
+output:
+  path: ../output/10_bioanalyzer_fragment_trace
+  formats: [png, svg]

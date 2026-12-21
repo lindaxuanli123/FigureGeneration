@@ -1,0 +1,28 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_pcr_titration.csv
+
+plot:
+  type: line
+  x: pcr_cycles
+  y: library_yield_nM
+  hue: protocol
+  hue_order: ["Standard Kit", "Ligation-Opt", "Combined-Opt"]
+  estimator: mean
+  errorbar: sd
+  markers: true
+  title: "PCR Cycle Titration — Molar Yield (10 ng Input)"
+  subtitle: "Combined-Opt reaches 30 nM target 2 cycles earlier, minimizing PCR bias"
+  xlabel: "PCR Amplification Cycles"
+  ylabel: "Library Concentration (nM)"
+  legend_title: "Prep Protocol"
+  legend_loc: upper left
+  reference_lines:
+    - axis: y
+      value: 30
+      label: "Sequencing Target (30 nM)"
+      color: "#009E73"
+
+output:
+  path: ../output/06_pcr_titration_line
+  formats: [png, svg]

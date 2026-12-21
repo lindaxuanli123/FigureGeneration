@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "figgen"
+version = "0.1.0"
+description = "Consistent figure generation toolkit for project update meetings and scientific publications (tailored for experimental & NGS optimization workflows)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+excel = [
+    "openpyxl>=3.1",
+]
+
+[project.scripts]
+figgen = "figgen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+figgen = ["static/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

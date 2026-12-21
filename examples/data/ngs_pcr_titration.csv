@@ -1,0 +1,61 @@
+pcr_cycles,protocol,replicate,library_yield_nM,duplication_pct
+6,Standard Kit,R1,6.2,3.1
+6,Standard Kit,R2,7.1,3.5
+6,Standard Kit,R3,5.8,2.9
+6,Standard Kit,R4,6.6,3.3
+8,Standard Kit,R1,14.8,6.8
+8,Standard Kit,R2,16.2,7.4
+8,Standard Kit,R3,13.9,6.4
+8,Standard Kit,R4,15.5,7.1
+10,Standard Kit,R1,30.5,13.4
+10,Standard Kit,R2,33.2,14.8
+10,Standard Kit,R3,28.9,12.7
+10,Standard Kit,R4,31.8,14.0
+12,Standard Kit,R1,54.1,22.6
+12,Standard Kit,R2,58.6,24.4
+12,Standard Kit,R3,51.4,21.5
+12,Standard Kit,R4,56.2,23.5
+14,Standard Kit,R1,72.4,34.8
+14,Standard Kit,R2,76.8,37.1
+14,Standard Kit,R3,69.5,33.2
+14,Standard Kit,R4,74.1,35.6
+6,Ligation-Opt,R1,11.4,2.4
+6,Ligation-Opt,R2,12.6,2.7
+6,Ligation-Opt,R3,10.8,2.2
+6,Ligation-Opt,R4,11.9,2.5
+8,Ligation-Opt,R1,24.6,5.1
+8,Ligation-Opt,R2,26.8,5.6
+8,Ligation-Opt,R3,23.4,4.8
+8,Ligation-Opt,R4,25.5,5.3
+10,Ligation-Opt,R1,49.2,9.8
+10,Ligation-Opt,R2,52.8,10.6
+10,Ligation-Opt,R3,46.9,9.3
+10,Ligation-Opt,R4,50.7,10.1
+12,Ligation-Opt,R1,78.4,16.5
+12,Ligation-Opt,R2,83.2,17.8
+12,Ligation-Opt,R3,75.1,15.7
+12,Ligation-Opt,R4,80.6,17.0
+14,Ligation-Opt,R1,96.5,25.2
+14,Ligation-Opt,R2,101.4,27.0
+14,Ligation-Opt,R3,93.2,24.1
+14,Ligation-Opt,R4,98.8,26.1
+6,Combined-Opt,R1,16.8,1.8
+6,Combined-Opt,R2,18.2,2.0
+6,Combined-Opt,R3,15.9,1.7
+6,Combined-Opt,R4,17.4,1.9
+8,Combined-Opt,R1,36.2,3.9
+8,Combined-Opt,R2,39.1,4.3
+8,Combined-Opt,R3,34.8,3.6
+8,Combined-Opt,R4,37.5,4.1
+10,Combined-Opt,R1,63.4,7.4
+10,Combined-Opt,R2,67.2,8.1
+10,Combined-Opt,R3,60.8,7.0
+10,Combined-Opt,R4,65.1,7.7
+12,Combined-Opt,R1,94.6,12.4
+12,Combined-Opt,R2,99.8,13.5
+12,Combined-Opt,R3,91.2,11.8
+12,Combined-Opt,R4,96.9,12.9
+14,Combined-Opt,R1,112.4,19.1
+14,Combined-Opt,R2,117.5,20.6
+14,Combined-Opt,R3,108.9,18.2
+14,Combined-Opt,R4,114.8,19.7

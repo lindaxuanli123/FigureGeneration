@@ -1,0 +1,25 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_read_fate_by_protocol.csv
+
+plot:
+  type: stacked_bar
+  x: protocol
+  y: read_pct
+  hue: read_category
+  order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  hue_order: ["Uniquely Mapped", "PCR Duplicates", "Off-Target", "Adapter Dimers", "Unmapped"]
+  normalize: true
+  show_values: true
+  value_fmt: "{:.1f}%"
+  min_segment_label: 5.0
+  title: "Sequencing Read Fate Composition Across Protocols"
+  subtitle: "Combined-Opt increases uniquely mapped reads from 66.2% to 84.6% while reducing dimers & duplicates"
+  xlabel: ""
+  ylabel: "Read Composition (%)"
+  legend_title: "Read Category"
+  legend_loc: outside_right
+
+output:
+  path: ../output/09_read_fate_stacked_bar
+  formats: [png, svg]

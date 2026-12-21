@@ -1,0 +1,20 @@
+# Shared visual theme for all NGS Library Prep Optimization figures.
+# Reference this file via `theme: theme.yaml` in any figure spec so every chart
+# in your slide deck or manuscript uses identical colors and styling.
+
+preset: slide_wide
+palette: scientific
+
+color_map:
+  # Consistent protocol color assignments across every figure
+  "Standard Kit": "#718096"   # Neutral slate (baseline / control)
+  "Enz-Frag v1": "#E69F00"    # Amber
+  "Ligation-Opt": "#2B6CB0"   # Steel blue
+  "Combined-Opt": "#009E73"   # Green (lead optimized protocol)
+
+  # Consistent read-fate color assignments for pie / donut charts
+  "Uniquely Mapped": "#009E73"
+  "PCR Duplicates": "#E69F00"
+  "Off-Target": "#2B6CB0"
+  "Adapter Dimers": "#D55E00"
+  "Unmapped": "#94A3B8"

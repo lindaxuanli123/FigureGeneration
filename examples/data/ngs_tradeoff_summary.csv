@@ -1,0 +1,13 @@
+run_id,protocol,library_yield_nM,duplication_pct,adapter_dimer_pct
+Std-1,Standard Kit,28.5,20.8,5.8
+Std-2,Standard Kit,31.2,19.1,5.2
+Std-3,Standard Kit,33.4,21.5,6.1
+Enz-1,Enz-Frag v1,38.4,15.4,3.9
+Enz-2,Enz-Frag v1,41.2,14.6,3.6
+Enz-3,Enz-Frag v1,39.8,16.1,4.1
+Lig-1,Ligation-Opt,48.6,11.8,2.6
+Lig-2,Ligation-Opt,51.4,11.1,2.3
+Lig-3,Ligation-Opt,49.5,12.2,2.5
+Opt-1,Combined-Opt,61.8,7.9,1.8
+Opt-2,Combined-Opt,65.2,7.2,1.5
+Opt-3,Combined-Opt,63.4,7.6,1.7

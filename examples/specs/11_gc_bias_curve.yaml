@@ -1,0 +1,28 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_gc_bias.csv
+
+plot:
+  type: gc_bias
+  x: gc_pct
+  y: norm_coverage
+  hue: protocol
+  hue_order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  gc_hist_col: genome_windows_pct
+  gc_hist_label: "Genome Windows (%)"
+  estimator: mean
+  errorbar: sd
+  ideal_line: 1.0
+  ideal_band: [0.8, 1.2]
+  xlim: [18, 79]
+  ylim: [0.0, 1.55]
+  title: "GC Content Coverage Uniformity Across Protocols"
+  subtitle: "Mean ± SD normalized coverage (n = 4); gray bars show reference genome GC window distribution"
+  xlabel: "GC Content (%)"
+  ylabel: "Normalized Coverage (Relative to Mean)"
+  legend_title: "Prep Protocol"
+  legend_loc: lower center
+
+output:
+  path: ../output/11_gc_bias_curve
+  formats: [png, svg]

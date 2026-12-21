@@ -1,0 +1,30 @@
+theme: theme.yaml
+preset: slide_square
+data: ../data/ngs_tradeoff_summary.csv
+
+plot:
+  type: scatter
+  x: library_yield_nM
+  y: duplication_pct
+  hue: protocol
+  hue_order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  size: adapter_dimer_pct
+  label_col: run_id
+  target_zone:
+    xmin: 55
+    xmax: 69
+    ymin: 4
+    ymax: 10
+    label: "Optimal QC Zone"
+  xlim: [24, 70]
+  ylim: [4, 24]
+  title: "Yield vs. Duplication Trade-off Across Runs"
+  subtitle: "Bubble size encodes adapter dimer % (smaller is cleaner)"
+  xlabel: "Library Molar Yield (nM)"
+  ylabel: "PCR Duplication Rate (%)"
+  legend_title: "Prep Protocol"
+  legend_loc: upper right
+
+output:
+  path: ../output/07_yield_vs_dup_scatter
+  formats: [png, svg]

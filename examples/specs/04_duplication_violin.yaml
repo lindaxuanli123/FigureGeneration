@@ -1,0 +1,28 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_fragment_qc.csv
+
+plot:
+  type: violin
+  x: protocol
+  y: duplication_pct
+  order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  inner: box
+  show_points: true
+  comparisons:
+    - ["Standard Kit", "Combined-Opt"]
+    - ["Ligation-Opt", "Combined-Opt"]
+  stat_test: welch
+  title: "PCR Duplication Rate Distribution"
+  subtitle: "Combined-Opt cuts duplication rate by >2.5× vs. Standard Kit (n = 12)"
+  xlabel: ""
+  ylabel: "PCR Duplication Rate (%)"
+  reference_lines:
+    - axis: y
+      value: 10
+      label: "QC Max Target (≤ 10%)"
+      color: "#DC2626"
+
+output:
+  path: ../output/04_duplication_violin
+  formats: [png, svg]

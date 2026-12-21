@@ -1,0 +1,364 @@
+protocol,fragment_size_bp,signal_fu
+Standard Kit,80,2.2
+Standard Kit,85,2.27
+Standard Kit,90,2.36
+Standard Kit,95,2.48
+Standard Kit,100,2.64
+Standard Kit,105,2.94
+Standard Kit,110,3.74
+Standard Kit,115,6.26
+Standard Kit,120,12.82
+Standard Kit,125,25.09
+Standard Kit,130,40.07
+Standard Kit,135,49.29
+Standard Kit,140,46.31
+Standard Kit,145,34.21
+Standard Kit,150,21.92
+Standard Kit,155,15.05
+Standard Kit,160,13.35
+Standard Kit,165,14.41
+Standard Kit,170,16.6
+Standard Kit,175,19.32
+Standard Kit,180,22.44
+Standard Kit,185,25.95
+Standard Kit,190,29.87
+Standard Kit,195,34.19
+Standard Kit,200,38.91
+Standard Kit,205,44.02
+Standard Kit,210,49.49
+Standard Kit,215,55.29
+Standard Kit,220,61.36
+Standard Kit,225,67.65
+Standard Kit,230,74.08
+Standard Kit,235,80.57
+Standard Kit,240,87.03
+Standard Kit,245,93.36
+Standard Kit,250,99.46
+Standard Kit,255,105.23
+Standard Kit,260,110.55
+Standard Kit,265,115.34
+Standard Kit,270,119.51
+Standard Kit,275,122.98
+Standard Kit,280,125.69
+Standard Kit,285,127.58
+Standard Kit,290,128.63
+Standard Kit,295,128.82
+Standard Kit,300,128.17
+Standard Kit,305,126.69
+Standard Kit,310,124.44
+Standard Kit,315,121.48
+Standard Kit,320,117.87
+Standard Kit,325,113.7
+Standard Kit,330,109.07
+Standard Kit,335,104.07
+Standard Kit,340,98.81
+Standard Kit,345,93.38
+Standard Kit,350,87.87
+Standard Kit,355,82.38
+Standard Kit,360,76.98
+Standard Kit,365,71.75
+Standard Kit,370,66.73
+Standard Kit,375,61.98
+Standard Kit,380,57.54
+Standard Kit,385,53.41
+Standard Kit,390,49.62
+Standard Kit,395,46.17
+Standard Kit,400,43.05
+Standard Kit,405,40.25
+Standard Kit,410,37.76
+Standard Kit,415,35.54
+Standard Kit,420,33.57
+Standard Kit,425,31.83
+Standard Kit,430,30.29
+Standard Kit,435,28.91
+Standard Kit,440,27.68
+Standard Kit,445,26.57
+Standard Kit,450,25.56
+Standard Kit,455,24.62
+Standard Kit,460,23.74
+Standard Kit,465,22.91
+Standard Kit,470,22.11
+Standard Kit,475,21.33
+Standard Kit,480,20.57
+Standard Kit,485,19.82
+Standard Kit,490,19.08
+Standard Kit,495,18.34
+Standard Kit,500,17.6
+Standard Kit,505,16.87
+Standard Kit,510,16.13
+Standard Kit,515,15.41
+Standard Kit,520,14.69
+Standard Kit,525,13.98
+Standard Kit,530,13.28
+Standard Kit,535,12.59
+Standard Kit,540,11.92
+Standard Kit,545,11.26
+Standard Kit,550,10.63
+Standard Kit,555,10.02
+Standard Kit,560,9.43
+Standard Kit,565,8.87
+Standard Kit,570,8.33
+Standard Kit,575,7.81
+Standard Kit,580,7.33
+Standard Kit,585,6.87
+Standard Kit,590,6.44
+Standard Kit,595,6.03
+Standard Kit,600,5.65
+Standard Kit,605,5.3
+Standard Kit,610,4.98
+Standard Kit,615,4.68
+Standard Kit,620,4.4
+Standard Kit,625,4.14
+Standard Kit,630,3.91
+Standard Kit,635,3.7
+Standard Kit,640,3.51
+Standard Kit,645,3.33
+Standard Kit,650,3.17
+Standard Kit,655,3.03
+Standard Kit,660,2.9
+Standard Kit,665,2.79
+Standard Kit,670,2.69
+Standard Kit,675,2.6
+Standard Kit,680,2.52
+Ligation-Opt,80,1.5
+Ligation-Opt,85,1.5
+Ligation-Opt,90,1.5
+Ligation-Opt,95,1.5
+Ligation-Opt,100,1.51
+Ligation-Opt,105,1.52
+Ligation-Opt,110,1.59
+Ligation-Opt,115,1.99
+Ligation-Opt,120,3.55
+Ligation-Opt,125,7.36
+Ligation-Opt,130,12.87
+Ligation-Opt,135,16.46
+Ligation-Opt,140,14.85
+Ligation-Opt,145,9.64
+Ligation-Opt,150,4.99
+Ligation-Opt,155,2.76
+Ligation-Opt,160,2.2
+Ligation-Opt,165,2.28
+Ligation-Opt,170,2.59
+Ligation-Opt,175,3.03
+Ligation-Opt,180,3.63
+Ligation-Opt,185,4.43
+Ligation-Opt,190,5.5
+Ligation-Opt,195,6.89
+Ligation-Opt,200,8.67
+Ligation-Opt,205,10.94
+Ligation-Opt,210,13.78
+Ligation-Opt,215,17.29
+Ligation-Opt,220,21.55
+Ligation-Opt,225,26.66
+Ligation-Opt,230,32.69
+Ligation-Opt,235,39.7
+Ligation-Opt,240,47.72
+Ligation-Opt,245,56.74
+Ligation-Opt,250,66.74
+Ligation-Opt,255,77.6
+Ligation-Opt,260,89.2
+Ligation-Opt,265,101.34
+Ligation-Opt,270,113.78
+Ligation-Opt,275,126.24
+Ligation-Opt,280,138.41
+Ligation-Opt,285,149.94
+Ligation-Opt,290,160.5
+Ligation-Opt,295,169.75
+Ligation-Opt,300,177.4
+Ligation-Opt,305,183.19
+Ligation-Opt,310,186.93
+Ligation-Opt,315,188.48
+Ligation-Opt,320,187.82
+Ligation-Opt,325,184.98
+Ligation-Opt,330,180.07
+Ligation-Opt,335,173.3
+Ligation-Opt,340,164.91
+Ligation-Opt,345,155.2
+Ligation-Opt,350,144.49
+Ligation-Opt,355,133.12
+Ligation-Opt,360,121.44
+Ligation-Opt,365,109.74
+Ligation-Opt,370,98.3
+Ligation-Opt,375,87.38
+Ligation-Opt,380,77.14
+Ligation-Opt,385,67.73
+Ligation-Opt,390,59.24
+Ligation-Opt,395,51.7
+Ligation-Opt,400,45.12
+Ligation-Opt,405,39.46
+Ligation-Opt,410,34.67
+Ligation-Opt,415,30.66
+Ligation-Opt,420,27.35
+Ligation-Opt,425,24.65
+Ligation-Opt,430,22.45
+Ligation-Opt,435,20.67
+Ligation-Opt,440,19.23
+Ligation-Opt,445,18.06
+Ligation-Opt,450,17.09
+Ligation-Opt,455,16.27
+Ligation-Opt,460,15.56
+Ligation-Opt,465,14.93
+Ligation-Opt,470,14.34
+Ligation-Opt,475,13.78
+Ligation-Opt,480,13.24
+Ligation-Opt,485,12.7
+Ligation-Opt,490,12.16
+Ligation-Opt,495,11.63
+Ligation-Opt,500,11.09
+Ligation-Opt,505,10.55
+Ligation-Opt,510,10.01
+Ligation-Opt,515,9.47
+Ligation-Opt,520,8.94
+Ligation-Opt,525,8.42
+Ligation-Opt,530,7.91
+Ligation-Opt,535,7.42
+Ligation-Opt,540,6.94
+Ligation-Opt,545,6.48
+Ligation-Opt,550,6.05
+Ligation-Opt,555,5.63
+Ligation-Opt,560,5.24
+Ligation-Opt,565,4.87
+Ligation-Opt,570,4.53
+Ligation-Opt,575,4.21
+Ligation-Opt,580,3.91
+Ligation-Opt,585,3.64
+Ligation-Opt,590,3.39
+Ligation-Opt,595,3.17
+Ligation-Opt,600,2.96
+Ligation-Opt,605,2.78
+Ligation-Opt,610,2.61
+Ligation-Opt,615,2.47
+Ligation-Opt,620,2.33
+Ligation-Opt,625,2.22
+Ligation-Opt,630,2.12
+Ligation-Opt,635,2.03
+Ligation-Opt,640,1.95
+Ligation-Opt,645,1.88
+Ligation-Opt,650,1.82
+Ligation-Opt,655,1.77
+Ligation-Opt,660,1.72
+Ligation-Opt,665,1.69
+Ligation-Opt,670,1.66
+Ligation-Opt,675,1.63
+Ligation-Opt,680,1.61
+Combined-Opt,80,1.2
+Combined-Opt,85,1.2
+Combined-Opt,90,1.2
+Combined-Opt,95,1.2
+Combined-Opt,100,1.2
+Combined-Opt,105,1.2
+Combined-Opt,110,1.22
+Combined-Opt,115,1.33
+Combined-Opt,120,1.74
+Combined-Opt,125,2.75
+Combined-Opt,130,4.22
+Combined-Opt,135,5.17
+Combined-Opt,140,4.73
+Combined-Opt,145,3.33
+Combined-Opt,150,2.07
+Combined-Opt,155,1.44
+Combined-Opt,160,1.25
+Combined-Opt,165,1.22
+Combined-Opt,170,1.22
+Combined-Opt,175,1.23
+Combined-Opt,180,1.26
+Combined-Opt,185,1.29
+Combined-Opt,190,1.36
+Combined-Opt,195,1.45
+Combined-Opt,200,1.61
+Combined-Opt,205,1.86
+Combined-Opt,210,2.24
+Combined-Opt,215,2.81
+Combined-Opt,220,3.66
+Combined-Opt,225,4.89
+Combined-Opt,230,6.65
+Combined-Opt,235,9.1
+Combined-Opt,240,12.45
+Combined-Opt,245,16.92
+Combined-Opt,250,22.76
+Combined-Opt,255,30.22
+Combined-Opt,260,39.53
+Combined-Opt,265,50.88
+Combined-Opt,270,64.37
+Combined-Opt,275,80.0
+Combined-Opt,280,97.65
+Combined-Opt,285,117.01
+Combined-Opt,290,137.63
+Combined-Opt,295,158.86
+Combined-Opt,300,179.95
+Combined-Opt,305,200.02
+Combined-Opt,310,218.16
+Combined-Opt,315,233.48
+Combined-Opt,320,245.18
+Combined-Opt,325,252.63
+Combined-Opt,330,255.45
+Combined-Opt,335,253.49
+Combined-Opt,340,246.88
+Combined-Opt,345,236.01
+Combined-Opt,350,221.51
+Combined-Opt,355,204.17
+Combined-Opt,360,184.85
+Combined-Opt,365,164.48
+Combined-Opt,370,143.92
+Combined-Opt,375,123.93
+Combined-Opt,380,105.14
+Combined-Opt,385,88.01
+Combined-Opt,390,72.83
+Combined-Opt,395,59.72
+Combined-Opt,400,48.69
+Combined-Opt,405,39.62
+Combined-Opt,410,32.33
+Combined-Opt,415,26.59
+Combined-Opt,420,22.15
+Combined-Opt,425,18.77
+Combined-Opt,430,16.21
+Combined-Opt,435,14.29
+Combined-Opt,440,12.83
+Combined-Opt,445,11.71
+Combined-Opt,450,10.82
+Combined-Opt,455,10.08
+Combined-Opt,460,9.44
+Combined-Opt,465,8.86
+Combined-Opt,470,8.32
+Combined-Opt,475,7.81
+Combined-Opt,480,7.31
+Combined-Opt,485,6.82
+Combined-Opt,490,6.35
+Combined-Opt,495,5.9
+Combined-Opt,500,5.46
+Combined-Opt,505,5.04
+Combined-Opt,510,4.64
+Combined-Opt,515,4.26
+Combined-Opt,520,3.91
+Combined-Opt,525,3.59
+Combined-Opt,530,3.29
+Combined-Opt,535,3.02
+Combined-Opt,540,2.77
+Combined-Opt,545,2.55
+Combined-Opt,550,2.36
+Combined-Opt,555,2.18
+Combined-Opt,560,2.03
+Combined-Opt,565,1.9
+Combined-Opt,570,1.78
+Combined-Opt,575,1.68
+Combined-Opt,580,1.6
+Combined-Opt,585,1.53
+Combined-Opt,590,1.47
+Combined-Opt,595,1.42
+Combined-Opt,600,1.37
+Combined-Opt,605,1.34
+Combined-Opt,610,1.31
+Combined-Opt,615,1.29
+Combined-Opt,620,1.27
+Combined-Opt,625,1.25
+Combined-Opt,630,1.24
+Combined-Opt,635,1.23
+Combined-Opt,640,1.23
+Combined-Opt,645,1.22
+Combined-Opt,650,1.21
+Combined-Opt,655,1.21
+Combined-Opt,660,1.21
+Combined-Opt,665,1.21
+Combined-Opt,670,1.2
+Combined-Opt,675,1.2
+Combined-Opt,680,1.2

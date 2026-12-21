@@ -1,0 +1,77 @@
+theme: theme.yaml
+preset: slide_full
+title: "NGS Library Prep Optimization — Project Update Summary"
+subtitle: "Combined enzymatic + ligation optimization improves yield, cuts PCR duplicates, and hits target insert size (10 ng input)"
+footer: "Run ID: OPT-2026-12 | NovaSeq 6000 2×150 bp | Bars/ribbons show Mean ± SD"
+
+layout:
+  nrows: 2
+  ncols: 2
+  panel_labels: true
+
+panels:
+  - data: ../data/ngs_yield_comparison.csv
+    filters:
+      input_dna: "10 ng"
+    type: bar
+    x: protocol
+    y: library_yield_ng
+    order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+    show_points: true
+    show_values: true
+    value_fmt: "{:.0f}"
+    comparisons:
+      - ["Standard Kit", "Combined-Opt"]
+    title: "Library Yield (10 ng Input)"
+    xlabel: ""
+    ylabel: "Yield (ng)"
+    reference_lines:
+      - axis: y
+        value: 150
+        label: "Min QC"
+        color: "#DC2626"
+
+  - data: ../data/ngs_fragment_qc.csv
+    type: violin
+    x: protocol
+    y: duplication_pct
+    order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+    inner: box
+    show_points: true
+    title: "PCR Duplication Rate"
+    xlabel: ""
+    ylabel: "Duplication (%)"
+    reference_lines:
+      - axis: y
+        value: 10
+        label: "Target ≤ 10%"
+        color: "#DC2626"
+
+  - data: ../data/ngs_ligation_matrix.csv
+    type: heatmap
+    index: ligation_time_min
+    columns: adapter_ratio
+    values: conversion_pct
+    row_order: ["10 min", "15 min", "20 min", "30 min", "45 min"]
+    col_order: ["5:1", "10:1", "15:1", "20:1", "30:1"]
+    cmap: YlGnBu
+    annot: true
+    fmt: ".0f"
+    cbar_label: "Conversion (%)"
+    title: "Ligation Time × Adapter Ratio"
+    xlabel: "Adapter : Insert Ratio"
+    ylabel: "Ligation Time"
+
+  - data: ../data/ngs_read_fate.csv
+    type: donut
+    labels: read_category
+    values: read_pct
+    other_threshold: 0.0
+    min_pct_label: 6.0
+    center_text: "48.2M\nReads"
+    value_unit: "%"
+    title: "Read Composition (Combined-Opt)"
+
+output:
+  path: ../output/08_ngs_update_dashboard
+  formats: [png, svg]

@@ -1,0 +1,49 @@
+protocol,replicate,insert_size_bp,duplication_pct,adapter_dimer_pct,q30_pct
+Standard Kit,R01,264,18.4,5.2,89.4
+Standard Kit,R02,278,19.8,5.8,88.9
+Standard Kit,R03,252,17.2,4.9,90.1
+Standard Kit,R04,289,21.1,6.1,88.5
+Standard Kit,R05,261,18.9,5.5,89.2
+Standard Kit,R06,271,20.3,5.9,88.7
+Standard Kit,R07,258,17.9,5.0,89.8
+Standard Kit,R08,283,22.0,6.4,88.1
+Standard Kit,R09,267,19.1,5.4,89.5
+Standard Kit,R10,275,20.5,5.7,89.0
+Standard Kit,R11,249,16.8,4.7,90.2
+Standard Kit,R12,286,21.4,6.2,88.4
+Enz-Frag v1,R01,291,14.6,3.8,91.2
+Enz-Frag v1,R02,304,15.8,4.1,90.8
+Enz-Frag v1,R03,286,13.9,3.5,91.6
+Enz-Frag v1,R04,312,16.4,4.3,90.5
+Enz-Frag v1,R05,295,14.9,3.7,91.4
+Enz-Frag v1,R06,299,15.2,3.9,91.0
+Enz-Frag v1,R07,288,14.1,3.4,91.8
+Enz-Frag v1,R08,308,16.0,4.2,90.7
+Enz-Frag v1,R09,294,14.7,3.6,91.3
+Enz-Frag v1,R10,301,15.4,4.0,91.1
+Enz-Frag v1,R11,283,13.5,3.3,91.9
+Enz-Frag v1,R12,306,15.9,4.1,90.9
+Ligation-Opt,R01,296,11.2,2.4,92.4
+Ligation-Opt,R02,305,12.1,2.7,92.0
+Ligation-Opt,R03,292,10.5,2.1,92.8
+Ligation-Opt,R04,309,12.6,2.8,91.8
+Ligation-Opt,R05,298,11.4,2.3,92.5
+Ligation-Opt,R06,302,11.8,2.6,92.2
+Ligation-Opt,R07,294,10.9,2.2,92.7
+Ligation-Opt,R08,307,12.3,2.7,92.1
+Ligation-Opt,R09,297,11.0,2.3,92.6
+Ligation-Opt,R10,304,11.9,2.5,92.3
+Ligation-Opt,R11,290,10.3,2.0,92.9
+Ligation-Opt,R12,306,12.0,2.6,92.1
+Combined-Opt,R01,301,7.4,1.6,93.8
+Combined-Opt,R02,306,8.1,1.9,93.5
+Combined-Opt,R03,297,6.9,1.4,94.1
+Combined-Opt,R04,309,8.4,2.0,93.4
+Combined-Opt,R05,302,7.6,1.7,93.9
+Combined-Opt,R06,304,7.9,1.8,93.6
+Combined-Opt,R07,299,7.2,1.5,94.0
+Combined-Opt,R08,307,8.2,1.9,93.5
+Combined-Opt,R09,300,7.5,1.6,93.8
+Combined-Opt,R10,305,8.0,1.8,93.7
+Combined-Opt,R11,298,7.0,1.5,94.1
+Combined-Opt,R12,303,7.7,1.7,93.8

@@ -1,0 +1,31 @@
+theme: theme.yaml
+preset: slide_wide
+data: ../data/ngs_yield_comparison.csv
+
+plot:
+  type: bar
+  x: input_dna
+  y: library_yield_ng
+  hue: protocol
+  order: ["1 ng", "10 ng", "50 ng"]
+  hue_order: ["Standard Kit", "Enz-Frag v1", "Ligation-Opt", "Combined-Opt"]
+  estimator: mean
+  errorbar: sd
+  show_points: true
+  show_values: true
+  value_fmt: "{:.0f}"
+  title: "NGS Library Yield Across DNA Input Amounts"
+  subtitle: "Mean ± SD with individual replicates (n = 5 per condition)"
+  xlabel: "DNA Input Mass"
+  ylabel: "Library Yield (ng)"
+  legend_title: "Prep Protocol"
+  legend_loc: upper left
+  reference_lines:
+    - axis: y
+      value: 150
+      label: "Min QC Yield (150 ng)"
+      color: "#DC2626"
+
+output:
+  path: ../output/01_yield_grouped_bar
+  formats: [png, svg]

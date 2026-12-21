@@ -1,0 +1,6 @@
+read_category,read_pct,reads_millions
+Uniquely Mapped,84.6,40.78
+PCR Duplicates,7.8,3.76
+Off-Target,4.1,1.98
+Adapter Dimers,1.9,0.92
+Unmapped,1.6,0.77

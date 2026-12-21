@@ -1,0 +1,26 @@
+theme: theme.yaml
+preset: slide_square
+data: ../data/ngs_ligation_matrix.csv
+
+plot:
+  type: heatmap
+  index: ligation_time_min
+  columns: adapter_ratio
+  values: conversion_pct
+  row_order: ["10 min", "15 min", "20 min", "30 min", "45 min"]
+  col_order: ["5:1", "10:1", "15:1", "20:1", "30:1"]
+  cmap: YlGnBu
+  annot: true
+  fmt: ".1f"
+  vmin: 25
+  vmax: 72
+  square: true
+  cbar_label: "Conversion Efficiency (%)"
+  title: "Adapter Ligation Optimization Matrix"
+  subtitle: "Sweet spot at 20 min ligation and 15:1–20:1 adapter ratio"
+  xlabel: "Adapter : Insert Molar Ratio"
+  ylabel: "Ligation Incubation Time"
+
+output:
+  path: ../output/05_ligation_heatmap
+  formats: [png, svg]

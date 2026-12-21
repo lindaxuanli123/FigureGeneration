@@ -1,0 +1,19 @@
+theme: theme.yaml
+preset: slide_square
+data: ../data/ngs_read_fate.csv
+
+plot:
+  type: donut
+  labels: read_category
+  values: reads_millions
+  other_threshold: 0.0
+  min_pct_label: 6.0
+  center_text: "48.2M\nTotal Reads"
+  value_unit: "M"
+  title: "Sequencing Read Fate Composition"
+  subtitle: "Combined-Opt protocol (10 ng input, NovaSeq 6000)"
+  legend_title: "Read Category"
+
+output:
+  path: ../output/02_read_fate_donut
+  formats: [png, svg]

@@ -1,0 +1,21 @@
+protocol,read_category,read_pct
+Standard Kit,Uniquely Mapped,66.2
+Standard Kit,PCR Duplicates,19.6
+Standard Kit,Off-Target,6.1
+Standard Kit,Adapter Dimers,5.6
+Standard Kit,Unmapped,2.5
+Enz-Frag v1,Uniquely Mapped,73.5
+Enz-Frag v1,PCR Duplicates,15.1
+Enz-Frag v1,Off-Target,5.3
+Enz-Frag v1,Adapter Dimers,3.9
+Enz-Frag v1,Unmapped,2.2
+Ligation-Opt,Uniquely Mapped,79.4
+Ligation-Opt,PCR Duplicates,11.5
+Ligation-Opt,Off-Target,4.7
+Ligation-Opt,Adapter Dimers,2.5
+Ligation-Opt,Unmapped,1.9
+Combined-Opt,Uniquely Mapped,84.6
+Combined-Opt,PCR Duplicates,7.8
+Combined-Opt,Off-Target,4.1
+Combined-Opt,Adapter Dimers,1.9
+Combined-Opt,Unmapped,1.6

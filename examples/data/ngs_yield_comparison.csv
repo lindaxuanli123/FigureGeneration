@@ -1,0 +1,61 @@
+protocol,input_dna,replicate,library_yield_ng,molarity_nM,conversion_eff_pct
+Standard Kit,1 ng,R1,42.5,11.2,24.1
+Standard Kit,1 ng,R2,46.1,12.1,26.0
+Standard Kit,1 ng,R3,39.8,10.5,22.8
+Standard Kit,1 ng,R4,44.2,11.6,25.2
+Standard Kit,1 ng,R5,41.6,10.9,23.6
+Enz-Frag v1,1 ng,R1,58.4,15.8,33.2
+Enz-Frag v1,1 ng,R2,62.0,16.7,35.1
+Enz-Frag v1,1 ng,R3,55.9,15.1,31.8
+Enz-Frag v1,1 ng,R4,60.3,16.2,34.4
+Enz-Frag v1,1 ng,R5,57.1,15.4,32.5
+Ligation-Opt,1 ng,R1,74.2,20.4,43.5
+Ligation-Opt,1 ng,R2,79.1,21.8,46.1
+Ligation-Opt,1 ng,R3,71.5,19.7,41.9
+Ligation-Opt,1 ng,R4,76.8,21.1,44.8
+Ligation-Opt,1 ng,R5,73.9,20.3,43.0
+Combined-Opt,1 ng,R1,96.4,26.8,56.2
+Combined-Opt,1 ng,R2,102.1,28.4,59.1
+Combined-Opt,1 ng,R3,94.0,26.1,54.8
+Combined-Opt,1 ng,R4,99.5,27.6,57.9
+Combined-Opt,1 ng,R5,97.8,27.2,56.8
+Standard Kit,10 ng,R1,118.4,31.2,32.4
+Standard Kit,10 ng,R2,126.0,33.1,34.5
+Standard Kit,10 ng,R3,112.5,29.6,30.8
+Standard Kit,10 ng,R4,121.8,32.0,33.2
+Standard Kit,10 ng,R5,115.9,30.5,31.7
+Enz-Frag v1,10 ng,R1,148.2,39.5,41.6
+Enz-Frag v1,10 ng,R2,156.4,41.7,43.8
+Enz-Frag v1,10 ng,R3,143.9,38.4,40.2
+Enz-Frag v1,10 ng,R4,151.7,40.5,42.5
+Enz-Frag v1,10 ng,R5,146.5,39.1,41.0
+Ligation-Opt,10 ng,R1,182.6,49.4,52.1
+Ligation-Opt,10 ng,R2,191.2,51.7,54.6
+Ligation-Opt,10 ng,R3,176.8,47.8,50.4
+Ligation-Opt,10 ng,R4,186.5,50.4,53.2
+Ligation-Opt,10 ng,R5,180.1,48.7,51.3
+Combined-Opt,10 ng,R1,228.4,62.4,65.4
+Combined-Opt,10 ng,R2,237.9,65.0,68.1
+Combined-Opt,10 ng,R3,221.5,60.5,63.5
+Combined-Opt,10 ng,R4,232.0,63.4,66.4
+Combined-Opt,10 ng,R5,226.8,61.9,64.9
+Standard Kit,50 ng,R1,245.0,64.5,36.8
+Standard Kit,50 ng,R2,258.4,68.0,38.9
+Standard Kit,50 ng,R3,238.2,62.7,35.6
+Standard Kit,50 ng,R4,251.6,66.2,37.8
+Standard Kit,50 ng,R5,242.9,63.9,36.4
+Enz-Frag v1,50 ng,R1,292.4,78.0,45.2
+Enz-Frag v1,50 ng,R2,305.1,81.4,47.3
+Enz-Frag v1,50 ng,R3,286.7,76.5,44.1
+Enz-Frag v1,50 ng,R4,298.0,79.5,46.0
+Enz-Frag v1,50 ng,R5,289.5,77.2,44.8
+Ligation-Opt,50 ng,R1,346.2,93.6,56.8
+Ligation-Opt,50 ng,R2,359.8,97.2,59.0
+Ligation-Opt,50 ng,R3,338.5,91.5,55.4
+Ligation-Opt,50 ng,R4,352.1,95.2,57.7
+Ligation-Opt,50 ng,R5,341.9,92.4,56.0
+Combined-Opt,50 ng,R1,412.6,112.8,69.5
+Combined-Opt,50 ng,R2,428.0,117.0,72.1
+Combined-Opt,50 ng,R3,404.2,110.5,68.0
+Combined-Opt,50 ng,R4,419.5,114.6,70.7
+Combined-Opt,50 ng,R5,409.1,111.8,68.9
